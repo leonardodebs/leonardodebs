@@ -30,10 +30,12 @@ DevOps Cloud Engineer atuando com AWS e Oracle OCI em ambientes multi-cliente de
 ## 🔹 Sobre mim
 
 * 🎓 Tecnólogo em Segurança da Informação (Senac Goiás)
+* 🔐 Analista de Infra e DevOps (PJ) na Vobys, alocado no cliente SEAD-GO, em ambientes híbridos com Linux, Docker e Kubernetes
 * 📜 AWS Certified Cloud Practitioner (CLF-C01)
 * ☁️ Trajetória de baixo para cima: do suporte técnico a Especialista de TI, hoje focado em cloud
 * 🏗️ Terraform e automação com Python, com pipelines CI/CD em GitHub Actions e GitLab CI
 * 🐧 Ambientes Linux e migrações híbridas de on-premise para cloud
+* 🤖 Explorando IA generativa aplicada à infraestrutura
 * 📍 Goiânia, GO, Brasil
 
 ## 🛠️ Tecnologias & Ferramentas
