@@ -31,7 +31,7 @@ DevOps Cloud Engineer atuando com AWS e Oracle OCI em ambientes multi-cliente de
 
 * 🎓 Tecnólogo em Segurança da Informação (Senac Goiás)
 * 🔐 DevOps Engineer na Vobys Gestão de Pessoas: sustentação da plataforma de Folha de Pagamento em clientes do setor público, com banco Oracle, observabilidade e resposta a incidentes
-* 📜 AWS Certified Cloud Practitioner (CLF-C01), expirada em out/2025
+* 📜 AWS Certified Cloud Practitioner (CLF-C01)
 * ☁️ Trajetória de baixo para cima: do suporte técnico a Coordenador de TI, hoje focado em cloud e DevOps
 * 🏗️ Terraform e automação com Python, com pipelines CI/CD em GitHub Actions e GitLab CI
 * 🐧 Ambientes Linux e migrações híbridas de on-premise para cloud
@@ -69,7 +69,7 @@ Git • VS Code • DBeaver • GLPI
 
 ## 🏅 Certificações & Formação
 
-* 🎓 **AWS Certified Cloud Practitioner** (CLF-C01), Amazon Web Services, expirada em out/2025
+* 🎓 **AWS Certified Cloud Practitioner** (CLF-C01), Amazon Web Services
 * 🎓 **Tecnólogo em Segurança da Informação**, Senac Goiás
 
 ## 🔭 No momento
