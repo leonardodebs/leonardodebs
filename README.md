@@ -30,9 +30,9 @@ DevOps Cloud Engineer atuando com AWS e Oracle OCI em ambientes multi-cliente de
 ## 🔹 Sobre mim
 
 * 🎓 Tecnólogo em Segurança da Informação (Senac Goiás)
-* 🔐 Analista de Infra e DevOps (PJ) na Vobys, alocado no cliente SEAD-GO, em ambientes híbridos com Linux, Docker e Kubernetes
-* 📜 AWS Certified Cloud Practitioner (CLF-C01)
-* ☁️ Trajetória de baixo para cima: do suporte técnico a Especialista de TI, hoje focado em cloud
+* 🔐 DevOps Engineer na Vobys Gestão de Pessoas: sustentação da plataforma de Folha de Pagamento em clientes do setor público, com banco Oracle, observabilidade e resposta a incidentes
+* 📜 AWS Certified Cloud Practitioner (CLF-C01), expirada em out/2025
+* ☁️ Trajetória de baixo para cima: do suporte técnico a Coordenador de TI, hoje focado em cloud e DevOps
 * 🏗️ Terraform e automação com Python, com pipelines CI/CD em GitHub Actions e GitLab CI
 * 🐧 Ambientes Linux e migrações híbridas de on-premise para cloud
 * 🤖 Explorando IA generativa aplicada à infraestrutura
@@ -69,7 +69,7 @@ Git • VS Code • DBeaver • GLPI
 
 ## 🏅 Certificações & Formação
 
-* 🎓 **AWS Certified Cloud Practitioner** (CLF-C01), Amazon Web Services
+* 🎓 **AWS Certified Cloud Practitioner** (CLF-C01), Amazon Web Services, expirada em out/2025
 * 🎓 **Tecnólogo em Segurança da Informação**, Senac Goiás
 
 ## 🔭 No momento
@@ -88,9 +88,17 @@ Blog técnico **totalmente automatizado**. Um workflow diário no GitHub Actions
 
 🌐 [Site](https://leonardodebs.github.io/tech-insights-blog/) · 🔗 [Repositório](https://github.com/leonardodebs/tech-insights-blog)
 
+### 🏠 Homelab de Infraestrutura, DevOps e SRE
+
+Dois servidores Ubuntu rodando 24/7 em casa, com a stack em Docker e tudo tratado como código: DNS com AdGuard Home + Unbound, observabilidade com Grafana, Prometheus, Uptime Kuma e Beszel, hardening com UFW e fail2ban, backup criptografado com Restic e teste de restauração. Incidentes, decisões e runbooks documentados no próprio repositório.
+
+**Stack:** Ubuntu Server • Docker • Grafana • Prometheus • Restic • Caddy • n8n
+
+🌐 [Documentação](https://leonardodebs.github.io/homelab-infrastructure-server/) · 🔗 [Servidor de infraestrutura](https://github.com/leonardodebs/homelab-infrastructure-server) · 🔗 [Servidor de automação](https://github.com/leonardodebs/homelab-automation-server)
+
 ### 📡 Observability Platform with AIOps
 
-Plataforma de **observabilidade nível produção**. Um agente Python coleta métricas a cada 30s, logs entram via Fluent Bit e Redis Streams, o **AWS Bedrock (Claude)** analisa e detecta anomalias, e alertas inteligentes saem por Slack, Email e PagerDuty, com dashboard em tempo real via WebSocket.
+Laboratório de **observabilidade com AIOps**. Um agente Python coleta métricas a cada 30s, logs entram via Fluent Bit e Redis Streams, o **AWS Bedrock (Claude)** analisa e detecta anomalias, e alertas inteligentes saem por Slack, Email e PagerDuty, com dashboard em tempo real via WebSocket.
 
 **Stack:** Python • FastAPI • AWS Bedrock • Redis Streams • InfluxDB • PostgreSQL
 
@@ -98,7 +106,7 @@ Plataforma de **observabilidade nível produção**. Um agente Python coleta mé
 
 ### 🏗️ AWS Production VPC Architecture
 
-VPC de produção completa na AWS seguindo o **Well-Architected Framework**. Multi-AZ com três camadas de subnets (pública, privada e de banco), NAT Gateway por AZ, VPC Endpoints, Flow Logs e configuração por ambiente (dev, staging, prod), provisionada inteiramente com Terraform.
+Arquitetura de VPC para produção na AWS seguindo o **Well-Architected Framework**. Multi-AZ com três camadas de subnets (pública, privada e de banco), NAT Gateway por AZ, VPC Endpoints, Flow Logs e configuração por ambiente (dev, staging, prod), provisionada inteiramente com Terraform.
 
 **Stack:** Terraform • AWS VPC • EC2 • IAM • HCL
 
@@ -106,7 +114,7 @@ VPC de produção completa na AWS seguindo o **Well-Architected Framework**. Mul
 
 ### 🌐 OCI Production VCN Architecture
 
-Fundação de rede **OCI nível produção** com Terraform, seguindo princípios Well-Architected dentro do Always Free Tier: VCN multi-subnet, security lists, route tables e Internet Gateway como módulos reutilizáveis.
+Fundação de rede **OCI** com Terraform, seguindo princípios Well-Architected dentro do Always Free Tier: VCN multi-subnet, security lists, route tables e Internet Gateway como módulos reutilizáveis.
 
 **Stack:** Terraform • Oracle Cloud • OCI VCN • HCL • IaC
 
@@ -114,7 +122,7 @@ Fundação de rede **OCI nível produção** com Terraform, seguindo princípios
 
 ### ⚙️ DevOps Full Stack AWS
 
-Projeto DevOps **end-to-end pronto para produção** na AWS. Aplicação FastAPI empacotada com Docker, infraestrutura provisionada com Terraform, CI/CD automatizado via GitHub Actions e observabilidade com CloudWatch mais stack local Prometheus e Grafana.
+Projeto DevOps **end-to-end** na AWS. Aplicação FastAPI empacotada com Docker, infraestrutura provisionada com Terraform, CI/CD automatizado via GitHub Actions e observabilidade com CloudWatch mais stack local Prometheus e Grafana.
 
 **Stack:** Terraform • Docker • GitHub Actions • FastAPI • Prometheus + Grafana
 
@@ -181,28 +189,6 @@ Aplicação **Full Stack de gestão financeira pessoal** com dashboards e contro
 **Stack:** React • Node.js • PostgreSQL
 
 🔗 [Repositório](https://github.com/leonardodebs/my-finance-hub)
-
-### 📚 CertiPlan Tutor
-
-Aplicação educacional desenvolvida para **auxiliar estudantes na preparação para certificações**, com organização de estudos e acompanhamento de progresso.
-
-**Principais recursos:**
-* 📖 Planejamento de estudos
-* 🎯 Organização de conteúdos
-* 📊 Acompanhamento de progresso
-
-🔗 [Repositório](https://github.com/leonardodebs/certiplan-tutor)
-
-### 🤖 AI English Tutor
-
-Aplicação baseada em **inteligência artificial para aprendizado de inglês**, focada em prática de conversação e melhoria de vocabulário.
-
-**Principais recursos:**
-* 🗣️ Simulação de conversação
-* 📚 Prática de vocabulário
-* 🤖 Assistente de aprendizado com IA
-
-🔗 [Repositório](https://github.com/leonardodebs/AI-English-Tutor)
 
 ## 📊 Estatísticas
 
