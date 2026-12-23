@@ -82,9 +82,9 @@ Git • VS Code • DBeaver • GLPI
 
 ### 📰 Tech Insights Blog (TechPulse AI) ⭐
 
-Blog técnico **totalmente automatizado**. Um workflow diário no GitHub Actions ingere feeds RSS por categoria, gera análises com **Claude Haiku 4.5**, valida em um quality gate com retry e feedback, publica via SSG e faz cross-post no LinkedIn. Zero intervenção manual.
+Blog técnico **totalmente automatizado**. Um workflow diário no GitHub Actions ingere feeds RSS por categoria, gera análises com **Gemini** (OpenRouter e Groq como reserva automática), valida em um quality gate com retry e feedback e publica via SSG. Zero intervenção manual.
 
-**Stack:** GitHub Actions • Claude Haiku 4.5 • React + Vite • TypeScript • Supabase
+**Stack:** GitHub Actions • Gemini • React + Vite • TypeScript • Supabase
 
 🌐 [Site](https://blog.leonardodebs.dev/) · 🔗 [Repositório](https://github.com/leonardodebs/tech-insights-blog)
 
