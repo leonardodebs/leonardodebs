@@ -86,7 +86,7 @@ Blog técnico **totalmente automatizado**. Um workflow diário no GitHub Actions
 
 **Stack:** GitHub Actions • Claude Haiku 4.5 • React + Vite • TypeScript • Supabase
 
-🌐 [Site](https://leonardodebs.github.io/tech-insights-blog/) · 🔗 [Repositório](https://github.com/leonardodebs/tech-insights-blog)
+🌐 [Site](https://blog.leonardodebs.dev/) · 🔗 [Repositório](https://github.com/leonardodebs/tech-insights-blog)
 
 ### 🏠 Homelab de Infraestrutura, DevOps e SRE
 
